@@ -6,11 +6,22 @@ export const members = [
         linkedin: "https://www.linkedin.com/in/jcarrilloz/",
         web: "https://javiiicz.github.io",
     },
+    {
+        name: "Julian Estrada",
+        image: "/images/headshots/alpha/Julian.jpeg",
+        linkedin: "https://www.linkedin.com/in/julian-estrada/",
+    },
     // Beta
     {
         name: "Caitlin Raymond",
         image: "/images/headshots/beta/Caitlin_Raymond.JPG",
         linkedin: "https://www.linkedin.com/in/caitlinaraymond/",
+    },
+    {
+        name: "Daniel Li",
+        image: "/images/headshots/beta/Daniel_L.jpeg",
+        linkedin: "https://www.linkedin.com/in/daniel-li-6856822b7/",
+        web: "https://www.debugdaniel.com/",
     },
     {
         name: "Hannah Beatty",
@@ -23,11 +34,6 @@ export const members = [
         linkedin: "www.linkedin.com/in/ivy-enyenihi",
     },
     {
-        name: "Rachel Farinas",
-        image: "/images/headshots/beta/Rachel_F.jpeg",
-        linkedin: "https://www.linkedin.com/in/rachel-farinas/",
-    },
-    {
         name: "Sabrina Perron-Vega",
         image: "/images/headshots/beta/Sabrina_Perron-Vega.JPG",
         linkedin: "https://www.linkedin.com/in/s-p-v-m09234/",
@@ -38,6 +44,16 @@ export const members = [
         linkedin: "https://www.linkedin.com/in/thomas-sydnor-2119622b3/",
     },
     // Gamma
+    {
+        name: "Alvin Lam",
+        image: "/images/headshots/gamma/Alvin_L.jpeg",
+        linkedin: "https://www.linkedin.com/company/ktp-sigma/posts/?feedView=all",
+    },
+    {
+        name: "Benito Sandoval",
+        image: "/images/headshots/gamma/Benito_S.jpeg",
+        linkedin: "https://www.linkedin.com/in/benito-sandoval-836464309/",
+    },
     {
         name: "Cedric Fine",
         image: "/images/headshots/gamma/Cedric_Fine2.jpg",
@@ -116,6 +132,11 @@ export const members = [
         linkedin: "https://www.linkedin.com/in/georgiafurman/",
     },
     {
+        name: "Iva Jacoby",
+        image: "/images/headshots/delta/Iva.jpeg",
+        linkedin: "https://www.linkedin.com/in/iva-jacoby-1990682a8/",
+    },
+    {
         name: "Keyan Dunmore",
         image: "/images/headshots/delta/Keyan_D.JPG",
         linkedin: "https://www.linkedin.com/in/keyan-dunmore-1b76b2270/",
@@ -149,6 +170,11 @@ export const members = [
         name: "Olaedo Umeh",
         image: "/images/headshots/delta/Ola.jpeg",
         linkedin: "https://www.linkedin.com/in/olaedoumeh/",
+    },
+    {
+        name: "Paige Swarthout",
+        image: "/images/headshots/delta/Paige.jpeg",
+        linkedin: "https://www.linkedin.com/in/paige-swarthout-92138b30a/",
     },
     // Epsilon
     {
@@ -317,7 +343,7 @@ export const eboard = [
     {
         name: "Paloma Alonso",
         image: "/images/headshots/zeta/Paloma_Alonso.JPG",
-        linkedin: "",
+        linkedin: "https://www.linkedin.com/in/palomaalonso17/",
         title: "VP of External Affairs",
     },
     {
@@ -335,7 +361,7 @@ export const eboard = [
     {
         name: "Joseph Buckard",
         image: "/images/headshots/zeta/Joseph_Buckard.JPG",
-        linkedin: "",
+        linkedin: "https://www.linkedin.com/in/josephbuckard/",
         title: "VP of Professional Development",
     },
     {
@@ -348,7 +374,7 @@ export const eboard = [
     {
         name: "Maggie Pan",
         image: "/images/headshots/zeta/Maggie_Pan.JPG",
-        linkedin: "",
+        linkedin: "https://www.linkedin.com/in/maggie-pan-23065a316/",
         title: "VP of Marketing",
     },
     {
@@ -628,16 +654,6 @@ export const alumni = [
         name: "Andy Dietel",
         image: "/images/headshots/delta/Andy.jpeg",
         linkedin: "https://www.linkedin.com/in/andrew-dietel/",
-    },
-    {
-        name: "Iva Jacoby",
-        image: "/images/headshots/delta/Iva.jpeg",
-        linkedin: "https://www.linkedin.com/in/iva-jacoby-1990682a8/",
-    },
-    {
-        name: "Paige Swarthout",
-        image: "/images/headshots/delta/Paige.jpeg",
-        linkedin: "https://www.linkedin.com/in/paige-swarthout-92138b30a/",
     },
     {
         name: "Reid Forst",
