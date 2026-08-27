@@ -14,8 +14,8 @@ const events = [
         title: "Open House",
         description:
             "Join us for one of our Open Houses! First, we'll give a presentation about what it means to be a brother in KTP. Then, we'll break out into open discussion and you'll have a chance to ask our brothers any questions related to rush, Kappa Theta Pi, or anything else you may be wondering!",
-        date: "",
-        location: "",
+        date: "09/02 8:00pm",
+        location: "Whitten Learning Center, Room 130",
     },
     {
         imageSrc: "/images/cocktail.png",
@@ -23,8 +23,8 @@ const events = [
         title: "Mixer",
         description:
             "Come out to our mixer to get to know our brothers better! You'll get to know more about our rush process, and ask any questions you may have about the fraternity.",
-        date: "",
-        location: "",
+        date: "09/03 8:00pm",
+        location: "Shalala Student Center, Room 395A",
     },
     {
         imageSrc: "/images/paper.png",
@@ -32,7 +32,7 @@ const events = [
         title: "Applications Due",
         description:
             "Make sure you get your applications submitted! No late applications will be accepted.",
-        date: "",
+        date: "09/07 11:59pm",
         location: "",
     },
     {
