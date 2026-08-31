@@ -61,7 +61,7 @@ export const members = [
     },
     {
         name: "Eden Pearson",
-        image: "/images/headshots/gamma/Eden_P.jpeg",
+        image: "/images/headshots/gamma/Eden_Pearson.jpeg",
         linkedin: "https://www.linkedin.com/in/edenepearson/",
     },
     {
@@ -138,7 +138,7 @@ export const members = [
     },
     {
         name: "Keyan Dunmore",
-        image: "/images/headshots/delta/Keyan_D.JPG",
+        image: "/images/headshots/delta/Keyan_Dunmore.JPG",
         linkedin: "https://www.linkedin.com/in/keyan-dunmore-1b76b2270/",
     },
     {
@@ -388,7 +388,7 @@ export const eboard = [
 export const gboard = [
     {
         name: "Keyan Dunmore",
-        image: "/images/headshots/delta/Keyan_D.JPG",
+        image: "/images/headshots/delta/Keyan_Dunmore.JPG",
         linkedin: "https://www.linkedin.com/in/keyan-dunmore-1b76b2270/",
         title: "Co-Director of New Member Education",
     },
@@ -422,6 +422,12 @@ export const gboard = [
         image: "/images/headshots/beta/Ivy_E.jpeg",
         linkedin: "www.linkedin.com/in/ivy-enyenihi",
         title: "Director of Women's Empowerment",
+    },
+    {
+        name: "Israela Kriebel",
+        image: "/images/headshots/zeta/Israela_Kriebel.JPG",
+        linkedin: "https://www.linkedin.com/in/israela-kriebel-992610382/",
+        title: "Director of Philanthropy",
     },
 ];
 
