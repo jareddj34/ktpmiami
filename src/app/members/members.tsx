@@ -138,7 +138,7 @@ export const members = [
     },
     {
         name: "Keyan Dunmore",
-        image: "/images/headshots/delta/Keyan_Dunmore.JPG",
+        image: "/images/headshots/delta/Keyan_Dunmore.jpeg",
         linkedin: "https://www.linkedin.com/in/keyan-dunmore-1b76b2270/",
     },
     {
@@ -388,7 +388,7 @@ export const eboard = [
 export const gboard = [
     {
         name: "Keyan Dunmore",
-        image: "/images/headshots/delta/Keyan_Dunmore.JPG",
+        image: "/images/headshots/delta/Keyan_Dunmore.jpeg",
         linkedin: "https://www.linkedin.com/in/keyan-dunmore-1b76b2270/",
         title: "Co-Director of New Member Education",
     },
