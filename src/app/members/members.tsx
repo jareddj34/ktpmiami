@@ -315,6 +315,94 @@ export const members = [
         image: "/images/headshots/zeta/Veronica_Alvarez.JPG",
         linkedin: "https://www.linkedin.com/in/veronica-alvarez-/",
     },
+    //Eta
+
+    // Eta
+    {
+        name: "Clarisse Coelho",
+        image: "/images/headshots/eta/Clarisse_Coelho.JPG",
+        linkedin: "https://www.linkedin.com/in/clarisse-coelho/",
+    },
+    {
+        name: "Danika Shepard",
+        image: "/images/headshots/eta/Danika_Shepard.JPG",
+        linkedin: "https://www.linkedin.com/in/danika-shepard/",
+    },
+    {
+        name: "Elisa Bonaparte-Wyse",
+        image: "/images/headshots/eta/Elisa_Bonaparte-Wyse.JPG",
+        linkedin: "https://www.linkedin.com/in/elisa-bonaparte-wyse/",
+    },
+    {
+        name: "Ella Pagano",
+        image: "/images/headshots/eta/Ella_Pagano.JPG",
+        linkedin: "https://www.linkedin.com/in/ellapagano128/",
+    },
+    {
+        name: "Emma Cannon",
+        image: "/images/headshots/eta/Emma_Cannon.JPG",
+        linkedin: "https://www.linkedin.com/in/emma-cannon-0b6807341/",
+    },
+    {
+        name: "Faith Ambaye",
+        image: "/images/headshots/eta/Faith_Ambaye.JPG",
+        linkedin: "https://www.linkedin.com/in/faith-ambaye-55b4a2343/",
+    },
+    {
+        name: "Gabrielle Stein-Plog",
+        image: "/images/headshots/eta/Gabrielle_Stein-Plog.JPG",
+        linkedin: "https://www.linkedin.com/in/gabrielle-stein-plog-8396a543b/",
+    },
+    {
+        name: "Gracen Halm",
+        image: "/images/headshots/eta/Gracen_Halm.JPG",
+        linkedin: "https://www.linkedin.com/in/gracen-halm-644abb34b/",
+    },
+    /*{
+        name: "Jack Ryan",
+        image: "/images/headshots/eta/Jack_Ryan.JPG",
+        linkedin: "",
+    },*/
+    {
+        name: "Lion Jang",
+        image: "/images/headshots/eta/Lion_Jang.JPG",
+        linkedin: "https://www.linkedin.com/in/lion-jang-840aa73b9/",
+    },
+    {
+        name: "Luke Arnold",
+        image: "/images/headshots/eta/Luke_Arnold.JPG",
+        linkedin: "https://www.linkedin.com/in/arnoldluke169/",
+    },
+    {
+        name: "Mandakhbayar (Matt) Manlaibaatar",
+        image: "/images/headshots/eta/Mandakhbayar(Matt)_Manlaibaatar.JPG",
+        linkedin: "",
+    },
+    {
+        name: "Michael White",
+        image: "/images/headshots/eta/Michael_White.JPG",
+        linkedin: "https://www.linkedin.com/in/michael-white-992793377/",
+    },
+    {
+        name: "Poojitha Palaniswamy",
+        image: "/images/headshots/eta/Poojitha_Palaniswamy.JPG",
+        linkedin: "https://www.linkedin.com/in/poojitha-palaniswamy-9a03192b8/",
+    },
+    {
+        name: "Rayan Arya",
+        image: "/images/headshots/eta/Rayan_Arya.JPG",
+        linkedin: "https://www.linkedin.com/in/rayan-arya/",
+    },
+    {
+        name: "Ryan Peck",
+        image: "/images/headshots/eta/Ryan_Peck.JPG",
+        linkedin: "https://www.linkedin.com/in/ryan-peck-99567a279/",
+    },
+    {
+        name: "Sofia Pereira",
+        image: "/images/headshots/eta/Sofia_Pereira.JPG",
+        linkedin: "https://www.linkedin.com/in/sofia-pereira-84457b432/",
+    },
 ].sort((a, b) => {
     const lastNameA = a.name.split(" ")[a.name.split(" ").length - 1];
     const lastNameB = b.name.split(" ")[b.name.split(" ").length - 1];
