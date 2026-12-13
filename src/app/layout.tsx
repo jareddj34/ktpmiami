@@ -1,39 +1,48 @@
-import Navbar from "@/components/Navbar";
 import "./globals.css";
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import Head from "next/head";
-import Testbar from "@/components/Testbar";
+import type { Metadata, Viewport } from "next";
+import { Lato } from "next/font/google";
+import SiteNav from "@/components/site/SiteNav";
+import SiteFooter from "@/components/site/SiteFooter";
+import MotionProvider from "@/components/motion/MotionProvider";
 
-const inter = Inter({ subsets: ["latin"] });
+const lato = Lato({
+    subsets: ["latin", "latin-ext"],
+    weight: ["300", "400", "700", "900"],
+    display: "swap",
+    variable: "--font-lato",
+});
 
 export const metadata: Metadata = {
-    title: "KTPMiami",
-    description: "KTP website for UMiami",
-    keywords:
-        "KTP, UMiami, Miami, Kappa Theta Pi, Technology, Fraternity, University of Miami",
+    title: {
+        default: "KTP Miami — Kappa Theta Pi, Sigma Chapter",
+        template: "%s · KTP Miami",
+    },
+    description:
+        "Kappa Theta Pi, Sigma Chapter — the professional technology fraternity at the University of Miami.",
+    keywords: [
+        "KTP",
+        "UMiami",
+        "Miami",
+        "Kappa Theta Pi",
+        "Technology",
+        "Fraternity",
+        "University of Miami",
+    ],
 };
 
-export default function RootLayout({
-    children,
-}: {
-    children: React.ReactNode;
-}) {
+export const viewport: Viewport = {
+    themeColor: "#09142b",
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
     return (
-        <html lang="en">
-            <Head>
-                <title>KTP Miami</title>
-                <meta name="description" content="KTP website for UMiami" />
-                <meta
-                    name="keywords"
-                    content="KTP, UMiami, Miami, Kappa Theta Pi, Technology, Fraternity"
-                />
-            </Head>
-            <body className="min-h-screen pt-12 bg-slate-50 antialiased">
-                <Navbar />
-                <div className="container max-w-7xl mx-auto h-full pt-10 pb-4">
-                    {children}
-                </div>
+        <html lang="en" className={lato.variable}>
+            <body className="min-h-screen font-sans">
+                <MotionProvider>
+                    <SiteNav />
+                    <main id="main">{children}</main>
+                    <SiteFooter />
+                </MotionProvider>
             </body>
         </html>
     );

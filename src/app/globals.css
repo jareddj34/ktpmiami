@@ -2,206 +2,219 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ==========================================================================
+   KTP design tokens
+   Every brand color, spacing step and interactive state lives here.
+   Colors are stored as "R G B" channels so Tailwind opacity modifiers work
+   (e.g. bg-ktp-navy/80). Use them through Tailwind: bg-ktp-navy, text-ktp-sky…
+   ========================================================================== */
 @layer base {
     :root {
-        --background: 0 0% 100%;
-        --foreground: 240 10% 3.9%;
+        /* Primary — the navy from the KΘΠ wordmark (public/images/Logo.jpg) */
+        --ktp-navy: 35 76 139; /* #234c8b */
+        /* Secondary — the periwinkle of the chapter flag */
+        --ktp-blue: 91 132 209; /* #5b84d1 */
+        /* Light blue of chapter shirts / the old timeline icons (#c3d2fa) */
+        --ktp-sky: 195 210 250;
+        /* Interactive accent — the original site's hover blue (#319ad4) */
+        --ktp-cyan: 49 154 212;
+        /* Surfaces & text */
+        --ktp-ink: 9 20 43; /* #09142b — deepest navy, dark sections */
+        --ktp-paper: 244 245 247; /* #f4f5f7 — light sections */
+        --ktp-line: 214 220 232; /* borders on light */
+        --ktp-muted: 92 104 128; /* secondary text on light, 5.6:1 on paper */
 
-        --muted: 240 4.8% 95.9%;
-        --muted-foreground: 240 3.8% 46.1%;
+        /* Spacing */
+        --space-section: clamp(6rem, 14vw, 12rem);
+        --space-gutter: clamp(1.25rem, 4vw, 3rem);
 
+        /* Interactive states */
+        --focus-ring: var(--ktp-cyan);
+
+        /* shadcn/ui tokens (components/ui/*), mapped onto the KTP palette */
+        --background: 220 14% 96%;
+        --foreground: 220 65% 10%;
+        --muted: 220 20% 92%;
+        --muted-foreground: 220 16% 43%;
         --popover: 0 0% 100%;
-        --popover-foreground: 240 10% 3.9%;
-
+        --popover-foreground: 220 65% 10%;
         --card: 0 0% 100%;
-        --card-foreground: 240 10% 3.9%;
-
-        --border: 240 5.9% 90%;
-        --input: 240 5.9% 90%;
-
-        --primary: 240 5.9% 10%;
-        --primary-foreground: 0 0% 98%;
-
-        --secondary: 240 4.8% 95.9%;
-        --secondary-foreground: 240 5.9% 10%;
-
-        --accent: 240 4.8% 95.9%;
-        --accent-foreground: 240 5.9% 10%;
-
+        --card-foreground: 220 65% 10%;
+        --border: 220 25% 87%;
+        --input: 220 25% 87%;
+        --primary: 216 60% 34%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 224 82% 87%;
+        --secondary-foreground: 216 60% 20%;
+        --accent: 224 82% 92%;
+        --accent-foreground: 216 60% 20%;
         --destructive: 0 84.2% 60.2%;
         --destructive-foreground: 0 0% 98%;
-
-        --ring: 240 5% 64.9%;
-
-        --radius: 0.5rem;
+        --ring: 201 65% 51%;
+        --radius: 0.25rem;
     }
 
-    .dark {
-        --background: 240 10% 3.9%;
-        --foreground: 0 0% 98%;
-
-        --muted: 240 3.7% 15.9%;
-        --muted-foreground: 240 5% 64.9%;
-
-        --popover: 240 10% 3.9%;
-        --popover-foreground: 0 0% 98%;
-
-        --card: 240 10% 3.9%;
-        --card-foreground: 0 0% 98%;
-
-        --border: 240 3.7% 15.9%;
-        --input: 240 3.7% 15.9%;
-
-        --primary: 0 0% 98%;
-        --primary-foreground: 240 5.9% 10%;
-
-        --secondary: 240 3.7% 15.9%;
-        --secondary-foreground: 0 0% 98%;
-
-        --accent: 240 3.7% 15.9%;
-        --accent-foreground: 0 0% 98%;
-
-        --destructive: 0 62.8% 30.6%;
-        --destructive-foreground: 0 85.7% 97.3%;
-
-        --ring: 240 3.7% 15.9%;
-    }
-    .bottom-boxes-container {
-        display: grid;
-        grid-template-columns: repeat(
-            auto-fill,
-            minmax(200px, 1fr)
-        ); /* Adjust the column width as needed */
-        gap: 20px; /* Adjust the gap between boxes as needed */
-        justify-items: center;
-        margin-top: 20px; /* Add margin to adjust the distance from the top content */
-    }
-    .grid-cols-centered {
-        display: grid;
-        grid-template-columns: 1fr; /* Single column grid */
-        place-content: center; /* Vertically center content */
-    }
-
-    .grid-cols-centered > :nth-child(n + 6) {
-        grid-row-start: 1; /* Place items in the first row */
-    }
-    .row {
-        display: -ms-flexbox;
-        display: flex;
-        -ms-flex-wrap: wrap;
-        flex-wrap: wrap;
-        margin-right: -15px;
-        margin-left: -15px;
-    }
-    .box {
-        padding: 30px;
-        position: relative;
-        border-radius: 10px;
-        margin: 0 10px 40px 10px;
-        background: white;
-        box-shadow: 0 10px 30px 0 rgba(68, 88, 144, 0.1);
-        transition: 0.3s;
-        text-align: center;
-    }
-    .icon {
-        margin: 0 auto 15px auto;
-        padding-top: 15px;
-        display: inline-block;
-        text-align: center;
-        border-radius: 50%;
-        width: 60px;
-        height: 60px;
-    }
-    .col-lg-4 {
-        flex: 0 0 auto;
-        width: 33.33333333%;
-    }
-    .col-lg-6 {
-        flex: 0 0 auto;
-        width: 50%;
-    }
-    .col-sm-12 {
-        flex: 0 0 auto;
-        width: 100%;
-    }
-    @media (max-width: 767px) {
-        /* Change the width to 100% for screens narrower than 768px (typical mobile devices) */
-        .col-lg-4 {
-            width: 100%;
-            margin-bottom: 20px; /* Optional: Add some margin between stacked boxes */
-        }
-        .col-lg-6 {
-            width: 100%;
-            margin-bottom: 20px;
-        }
-    }
-
-    .hover-path:hover path {
-        fill: #319ad4; /* Change this to your desired hover color */
-    }
-
-    .dropdown {
-        position: relative;
-        display: inline-block;
-    }
-
-    /* Dropdown content (hidden by default) */
-    .dropdown-content {
-        display: none;
-        position: absolute;
-        background-color: #fff;
-        min-width: 160px;
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-        z-index: 1;
-    }
-    /* Links in the dropdown */
-    .dropdown-content a {
-        color: #333;
-        padding: 12px 16px;
-        text-decoration: none;
-        display: block;
-    }
-
-    /* Change color on hover */
-    .dropdown-content a:hover {
-        background-color: #f1f1f1;
-    }
-
-    /* Show dropdown on hover */
-    .dropdown:hover .dropdown-content {
-        display: block;
-    }
-
-    .block:hover {
-        color: grey;
-    }
-    .anchor:before {
-        content: "";
-        display: block;
-        height: 60px; /* or whatever height you want */
-        margin-top: -60px; /* this should be the negative value of height */
-        visibility: hidden;
-    }
-
-    .hero-container {
-        display: flex;
-        flex-direction: column;
-        min-height: 75vh;
-        position: relative;
-        margin-top: 50px;
-    }
-
-    .carousel {
-        display: grid;
-        grid-template-columns: 50% auto;
-    }
-}
-
-@layer base {
     * {
         @apply border-border;
     }
+
+    html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+    }
+
     body {
-        @apply bg-background text-foreground;
+        @apply bg-ktp-paper text-ktp-ink antialiased;
+        font-feature-settings: "kern", "liga";
+    }
+
+    ::selection {
+        background: rgb(var(--ktp-sky));
+        color: rgb(var(--ktp-ink));
+    }
+
+    :focus-visible {
+        outline: 2px solid rgb(var(--focus-ring));
+        outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+}
+
+/* ==========================================================================
+   Reusable type + pixel utilities
+   ========================================================================== */
+@layer components {
+    /* Oversized editorial display type */
+    .display-xl {
+        font-weight: 900;
+        line-height: 0.86;
+        letter-spacing: -0.045em;
+        font-size: clamp(3.5rem, 13vw, 13rem);
+    }
+    .display-lg {
+        font-weight: 900;
+        line-height: 0.9;
+        letter-spacing: -0.04em;
+        font-size: clamp(2.75rem, 8vw, 7.5rem);
+    }
+    .display-md {
+        font-weight: 700;
+        line-height: 1;
+        letter-spacing: -0.03em;
+        font-size: clamp(2rem, 4.5vw, 4rem);
+    }
+    .eyebrow {
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+    }
+
+    /* Subtle pixel-grid texture. Set --grid-color to tint it. */
+    .pixel-grid {
+        --grid-color: rgb(var(--ktp-sky) / 0.08);
+        background-image: linear-gradient(var(--grid-color) 1px, transparent 1px),
+            linear-gradient(90deg, var(--grid-color) 1px, transparent 1px);
+        background-size: 24px 24px;
+    }
+
+    /* Hard-edged "pixel" border built from box shadows — no rounded corners */
+    .pixel-frame {
+        box-shadow:
+            0 -4px 0 0 currentColor,
+            0 4px 0 0 currentColor,
+            -4px 0 0 0 currentColor,
+            4px 0 0 0 currentColor;
+    }
+
+    /* Retro arrow cursor, only used on the Rush page */
+    .pixel-cursor,
+    .pixel-cursor a,
+    .pixel-cursor button {
+        cursor:
+            url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='24' shape-rendering='crispEdges'><path fill='%2309142b' d='M0 0h2v2H0zM0 2h2v18H0zM2 2h2v2H2zM4 4h2v2H4zM6 6h2v2H6zM8 8h2v2H8zM10 10h2v2h-2zM12 12h2v2h-2zM8 14h6v2H8zM6 16h2v2H6zM8 16h2v4H8zM4 18h2v2H4zM2 20h2v2H2zM10 20h2v2h-2z'/><path fill='white' d='M2 4h2v16H2zM4 6h2v12H4zM6 8h2v8H6zM8 10h2v4H8zM10 12h2v2h-2z'/></svg>")
+                0 0,
+            auto;
+    }
+
+    /* Image card that goes grayscale → color on hover/focus */
+    .duotone-hover img {
+        filter: grayscale(1) contrast(1.05);
+        transition:
+            filter 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+            transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .duotone-hover:hover img,
+    .duotone-hover:focus-within img {
+        filter: grayscale(0) contrast(1);
+        transform: scale(1.04);
+    }
+    @media (hover: none) {
+        .duotone-hover img {
+            filter: none;
+        }
+    }
+}
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        scrollbar-width: none;
+    }
+}
+
+/* ---------------------------------------------------------------------------
+   Pixel sprites (src/components/pixel/Sprite.tsx)
+--------------------------------------------------------------------------- */
+@layer components {
+    .sprite-sheet {
+        animation: sprite-sheet var(--sprite-duration, 1s) steps(var(--sprite-steps, 1), jump-none) infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+        .sprite-sheet {
+            animation: none;
+        }
+    }
+
+    /* Placeholder: "transparent canvas" checkerboard inside a stepped frame */
+    .sprite-placeholder {
+        container-type: size;
+        background-color: rgb(var(--ktp-paper));
+        background-image:
+            linear-gradient(45deg, rgb(var(--ktp-line)) 25%, transparent 25%, transparent 75%, rgb(var(--ktp-line)) 75%),
+            linear-gradient(45deg, rgb(var(--ktp-line)) 25%, transparent 25%, transparent 75%, rgb(var(--ktp-line)) 75%);
+        background-size: 16px 16px;
+        background-position: 0 0, 8px 8px;
+        box-shadow:
+            0 -4px 0 0 rgb(var(--ktp-ink) / 0.35),
+            0 4px 0 0 rgb(var(--ktp-ink) / 0.35),
+            -4px 0 0 0 rgb(var(--ktp-ink) / 0.35),
+            4px 0 0 0 rgb(var(--ktp-ink) / 0.35);
+    }
+}
+
+@keyframes sprite-sheet {
+    from {
+        background-position-x: 0%;
+    }
+    to {
+        background-position-x: 100%;
     }
 }
