@@ -149,16 +149,16 @@ const ALL_MEMBERS: Member[] = [
     // ── Epsilon ─────────────────────────────────────────────────────────────
     { name: "Adam Cannizzo", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Adam_Cannizzo.jpg`, linkedin: "https://www.linkedin.com/in/adam-cannizzo/" },
     // Fixed: extensions below now match the files on disk (.JPG), which broke on case-sensitive hosting.
-    { name: "Ciara Escalante", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Ciara_Escalante.JPG`, linkedin: "https://www.linkedin.com/in/ciara-escalante-663750385/" },
-    { name: "Elijah Corpuz", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Elijah_Corpuz.JPG`, linkedin: "https://www.linkedin.com/in/elijah-corpuz/" },
+    { name: "Ciara Escalante", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Ciara_Escalante.jpg`, linkedin: "https://www.linkedin.com/in/ciara-escalante-663750385/" },
+    { name: "Elijah Corpuz", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Elijah_Corpuz.jpg`, linkedin: "https://www.linkedin.com/in/elijah-corpuz/" },
     // REVIEW: the old Directors list used https://ellahartsell.lovable.app/ instead.
     { name: "Ella Hartsell", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Ella_Hartsell.jpg`, linkedin: "https://www.linkedin.com/in/ella-hartsell/", website: "https://ellahartsell.com/" },
     { name: "Estuardo Alejandre Mar", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Estuardo_Alejandre-Mar.jpg`, linkedin: "https://www.linkedin.com/in/estuardoalejandremar/" },
     { name: "Everett Miller", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Everett_Miller.jpg`, linkedin: "https://www.linkedin.com/in/everettmiller/" },
     { name: "Gita Wagle", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Gita_Wagle.jpg`, linkedin: "https://www.linkedin.com/in/gita-wagle-b1866a184/" },
-    { name: "Isabella Song", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Isabella_Song.JPG`, linkedin: "https://www.linkedin.com/in/isabellassong/" },
+    { name: "Isabella Song", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Isabella_Song.jpg`, linkedin: "https://www.linkedin.com/in/isabellassong/" },
     { name: "Jt Moriarty", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Jt_Moriarty.jpg`, linkedin: "https://www.linkedin.com/in/jerald-moriarty-309176354/" },
-    { name: "Orel Stein", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Orel_Stein.JPG`, linkedin: "https://www.linkedin.com/in/orel-stein/", website: "https://orelstein.com/" },
+    { name: "Orel Stein", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Orel_Stein.jpg`, linkedin: "https://www.linkedin.com/in/orel-stein/", website: "https://orelstein.com/" },
     { name: "Sebastian Rivas", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Sebastian_Rivas.jpg`, linkedin: "https://www.linkedin.com/in/sebastianjrivas/" },
     { name: "William Oliver", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/William_Oliver.png`, linkedin: "https://www.linkedin.com/in/william-oliver-506018377/" },
     { name: "Zara Bitonti-Rivero", pledgeClass: "Epsilon", status: "active", image: `${H}/epsilon/Zara_Bitonti_Rivero.JPG`, linkedin: "https://www.linkedin.com/in/zara-bitonti-rivero-337739360/" },
@@ -179,7 +179,7 @@ const ALL_MEMBERS: Member[] = [
     { name: "Paloma Alonso", pledgeClass: "Zeta", status: "active", image: `${H}/zeta/Paloma_Alonso.JPG`, linkedin: "https://www.linkedin.com/in/palomaalonso17/" },
     { name: "Paola Leon", pledgeClass: "Zeta", status: "active", image: `${H}/zeta/Paola_Leon.JPG`, linkedin: "https://www.linkedin.com/in/paolaleon33/" },
     // Fixed: file on disk is .jpg (was referenced as .JPG).
-    { name: "Veronica Alvarez", pledgeClass: "Zeta", status: "active", image: `${H}/zeta/Veronica_Alvarez.jpg`, linkedin: "https://www.linkedin.com/in/veronica-alvarez-/" },
+    { name: "Veronica Alvarez", pledgeClass: "Zeta", status: "active", image: `${H}/zeta/Veronica_Alvarez.JPG`, linkedin: "https://www.linkedin.com/in/veronica-alvarez-/" },
 
     // ── Eta ─────────────────────────────────────────────────────────────────
     // Fixed: every Eta headshot on disk is .jpg (they were referenced as .JPG).
