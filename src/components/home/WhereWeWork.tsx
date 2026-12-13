@@ -10,13 +10,12 @@
  * smooth-scroll dependency was left out on purpose (no scroll hijacking).
  * See docs/REDESIGN.md for the licensing note.
  *
- * Company data lives in src/data/companies.ts. Sigma companies and KTP's
- * national alumni network are kept apart, and labeled apart, on purpose.
+ * Company data lives in src/data/companies.ts.
  */
 import Image from "next/image";
 import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform, type MotionValue } from "framer-motion";
-import { nationalCompanies, sigmaCompanies, type Company } from "@/data/companies";
+import { sigmaCompanies, type Company } from "@/data/companies";
 import { Reveal } from "@/components/motion";
 
 const HEADLINE = "Where we work";
@@ -59,19 +58,10 @@ export default function WhereWeWork() {
             </div>
 
             <div ref={logoRef} className="container flex flex-col items-center gap-20 pb-section">
-                {sigmaCompanies.length > 0 && (
-                    <CompanyGroup
-                        title="Sigma members and alumni"
-                        intro="Where brothers from our chapter have interned and work."
-                        companies={sigmaCompanies}
-                        progress={logoProgress}
-                        reduce={reduce}
-                    />
-                )}
                 <CompanyGroup
-                    title="The KTP national network"
-                    intro="Kappa Theta Pi has chapters across the country. Alumni from those chapters work at companies like these, and joining Sigma connects you to that network."
-                    companies={nationalCompanies}
+                    title="Sigma members and alumni"
+                    intro="Where brothers from our chapter have interned and work."
+                    companies={sigmaCompanies}
                     progress={logoProgress}
                     reduce={reduce}
                 />

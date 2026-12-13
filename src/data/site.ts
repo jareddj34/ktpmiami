@@ -30,7 +30,7 @@ export const socialLinks = [
     },
 ];
 
-/** From the Fall 2026 Open House slides. REVIEW: confirm this is the address to publish. */
+/** Chapter contact email (confirmed for publishing). */
 export const contactEmail: string | null = "ktp@miami.edu";
 
 export const about = {

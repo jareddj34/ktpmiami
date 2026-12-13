@@ -1,19 +1,13 @@
 /**
  * WHERE WE WORK
  * ---------------------------------------------------------------------------
- * Two separate lists, so national accomplishments are never presented as
- * Sigma Chapter ones.
- *
- * sigmaCompanies — where Sigma members and alumni have interned or work.
- *   Add a company only once it is confirmed. It is empty for now; the
- *   section shows only the national list until something is added.
- *
- * nationalCompanies — where KTP members and alumni across all chapters work.
+ * Companies where Sigma Chapter members and alumni have interned or work.
  *
  * Logos live in public/images/Icons_and_Logos/companies/. They were trimmed
  * and resized from the originals. To add one: drop the file in that folder
  * and add a line with its pixel width and height (used for the aspect ratio).
- * Logos are trademarks of their respective companies.
+ * The section lays them out in rows that alternate 7 / 6, so 46 or 52 logos
+ * come out even. Logos are trademarks of their respective companies.
  */
 
 export interface Company {
@@ -23,11 +17,7 @@ export interface Company {
     height: number;
 }
 
-/** REVIEW: add confirmed Sigma Chapter companies here. */
-export const sigmaCompanies: Company[] = [];
-
-/** REVIEW: confirm whether this list is Sigma-specific or KTP-wide (see WhereWeWork labels). */
-export const nationalCompanies: Company[] = [
+export const sigmaCompanies: Company[] = [
     { name: "Google", logo: "/images/Icons_and_Logos/companies/google.webp", width: 640, height: 198 },
     { name: "Apple", logo: "/images/Icons_and_Logos/companies/apple.svg", width: 814, height: 1000 },
     { name: "Microsoft", logo: "/images/Icons_and_Logos/companies/microsoft.webp", width: 640, height: 137 },
