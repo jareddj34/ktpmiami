@@ -24,7 +24,7 @@ const posts = [
         </ul>
         </>
         ),
-        pic: "/images/AlphaBeta.jpeg",
+        pic: "/images/GroupShots/AlphaBeta.jpeg",
         alt: "",
     },
     {
@@ -40,14 +40,16 @@ const posts = [
             such a great experience working on this project, allowing me to demonstrate my skills in 
             Unity VR, and collaborate with talented individuals like Dr. Visser and Dr. Lisetti. 
             The documentation for the project can be viewed`,
-        pic: "/images/AlphaBeta.jpeg",
+        pic: "/images/GroupShots/AlphaBeta.jpeg",
         alt: "",
     },
 ];
 
+// REVIEW: this page isn't linked from the navigation. The second post's text
+// reads like a personal research write-up under a "Hackathon Win" title.
 export default function Blog() {
     return (
-        <>
+        <div className="container max-w-5xl pb-24 pt-32">
             <h1 className="flex justify-center text-5xl mt-8 font-bold">
                 Blog
             </h1>
@@ -94,6 +96,6 @@ export default function Blog() {
                 <CarouselPrevious />
                 <CarouselNext />
             </Carousel> */}
-        </>
-    )
+        </div>
+    );
 }

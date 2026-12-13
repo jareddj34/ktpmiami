@@ -1,33 +1,42 @@
-import Footer from "@/components/Footer";
-import Image from "next/legacy/image";
-import MembersGrid from "./membersgrid";
-import Eboard from "./eboard";
-import Gboard from "./gboard";
-import List from "./list";
+import type { Metadata } from "next";
+import PageIntro from "@/components/site/PageIntro";
+import Directory from "@/components/members/Directory";
+import { activeMembers, alumni, PLEDGE_CLASSES } from "@/data/members";
+import { CountUp } from "@/components/motion";
 
-export default function Members() {
+export const metadata: Metadata = {
+    title: "Members",
+    description: "Meet the executive board, directors, active members and alumni of KTP's Sigma Chapter at the University of Miami.",
+};
+
+export default function MembersPage() {
+    const figures = [
+        { n: activeMembers.length, label: "Active" },
+        { n: alumni.length, label: "Alumni" },
+        { n: PLEDGE_CLASSES.length, label: "Classes" },
+    ];
+
     return (
         <>
-            {/* <div className="anchor" id="eboard">
-                <h1 className="flex justify-center text-5xl mt-4 font-bold text-center">
-                    Executive Board
-                </h1>
+            <PageIntro
+                title="Our members."
+                aside={
+                    <dl className="grid grid-cols-3 border-t border-white/15">
+                        {figures.map((f) => (
+                            <div key={f.label} className="border-r border-white/15 pt-5 last:border-r-0 [&:not(:first-child)]:pl-5">
+                                <dt className="eyebrow text-white/60">{f.label}</dt>
+                                <dd className="mt-2 text-5xl font-black tracking-tight md:text-6xl">
+                                    <CountUp value={f.n} />
+                                </dd>
+                            </div>
+                        ))}
+                    </dl>
+                }
+            >
+                Builders, designers, researchers and friends — the people who make up Kappa Theta Pi at the University of Miami.
+            </PageIntro>
 
-                <hr className="bg-black-500 h-px my-6" />
-                <Eboard />
-            </div> */}
-
-            <div className="anchor" id="directors">
-                <Gboard />
-            </div>
-
-            <div className="anchor" id="actives">
-                <MembersGrid />
-            </div>
-
-            <div className="anchor" id="list">
-                <List />
-            </div>
+            <Directory />
         </>
     );
 }
