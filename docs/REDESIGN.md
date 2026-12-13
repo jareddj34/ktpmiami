@@ -45,12 +45,12 @@ The "Where we work" interaction (letters and logos converge as you scroll) is ad
 **Before launch:** check Skiper UI's license terms (https://skiper-ui.com) and add any attribution they require.
 
 ## Content that needs review
-- **Contact email:** `ktp@miami.edu` comes from the Fall 2026 Open House slides and now shows in the footer and on the Rush page. Confirm it should be public.
+- **Contact email:** ✅ `ktp@miami.edu` confirmed for publishing (footer and Rush page).
 - **Pillars:** descriptions and examples come from the Open House presentation. Service and inclusion activities sit under Social Growth, and networking/mentorship under Alumni Connection, because neither has its own pillar. Move them if the chapter prefers.
-- **Where we work:** shows 46 company logos (PNC was dropped to make the 7/6 rows even; its file is still in `companies/`) under the label "The KTP national network". Confirm whether this list is KTP-wide or Sigma-specific; if Sigma, move it to `sigmaCompanies` in `companies.ts` and the section shows it under "Sigma members and alumni" instead.
-- **Why we love KTP:** all seven responses are approved by the members. "Billy" is matched to Isabella Song (VP of Finance, Civil Engineering); confirm the match and the display name.
+- **Where we work:** ✅ confirmed Sigma-specific. The 46 logos are in `sigmaCompanies` in `companies.ts` and show under "Sigma members and alumni". PNC was dropped to keep the 7/6 rows even; its file is still in `companies/`.
+- **Why we love KTP:** ✅ all seven responses approved by the members. "Billy" is Isabella Song (VP of Finance), shown by her nickname.
 - **KTP in numbers:** "21+ academic disciplines" is from the Open House slide. The alumni count is only as complete as the alumni list in `members.ts`.
-- **Rush, for the next cycle:** confirm the eligibility rules, the 8 process steps and the dress codes. The Meet & Greet slide says both "Business Casual" and "Casual". Fall 2026 dates are kept in `rush.lastCycle` but not shown. The old site data differs from the slides on the mixer location (Room 395A vs. Lakeview Terrace) and the application deadline (11:59 PM vs. 10:00 PM). No application link or FAQ yet.
+- **Rush, for the next cycle:** no details yet, so the page stays generic (eligibility, the 8 steps, and a pointer to Instagram; no dates). When the next cycle is announced: set `rush.upcoming` in `rush.ts` and the dated schedule appears; confirm the eligibility rules, steps and dress codes (the Meet & Greet slide says both "Business Casual" and "Casual"); add the application link and any FAQs. Fall 2026 dates are kept in `rush.lastCycle` but not shown.
 - **About:** the old paragraph's last sentences describe recruiting the *first* class. They're kept in `site.ts → about.outdated` but not displayed.
 - **Members:**
   - Ella Hartsell's website differs between the old member list (`ellahartsell.com`) and the old director list (`ellahartsell.lovable.app`).

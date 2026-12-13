@@ -101,8 +101,7 @@ const ENTRIES: Entry[] = [
     },
     {
         id: "billy",
-        // REVIEW: "Billy" on the Open House slide is the VP of Finance studying
-        // Civil Engineering, which matches Isabella Song in leadership.ts.
+        // "Billy" is Isabella Song (VP of Finance). Shown by her nickname.
         name: "Billy",
         memberName: "Isabella Song",
         discipline: "Civil Engineering",
